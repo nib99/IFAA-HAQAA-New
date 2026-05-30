@@ -1,0 +1,984 @@
+<!doctype html>
+<html lang="om" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="IFAA HAQAA - Premium Harargee Agricultural Products Trading. Khat, Jimaa, Yellow Coffee &amp; Fresh Meat. Trusted for 10+ years.">
+  <meta name="author" content="IFAA HAQAA Trading Company">
+  <meta name="keywords" content="Harargee, agricultural products, khat, jimaa, coffee, meat, trading, Ethiopia, wholesale, export">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="IFAA HAQAA - Premium Harargee Agricultural Products">
+  <meta property="og:description" content="Quality agricultural products from Harargee. Khat, Jimaa, Yellow Coffee &amp; Fresh Meat.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ifaahaqaa.com">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="IFAA HAQAA Trading">
+  <meta name="twitter:description" content="Premium Harargee Agricultural Products">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='50' fill='%23c29134'/><text x='50' y='65' font-size='60' font-weight='bold' text-anchor='middle' fill='%23fff'>IH</text></svg>">
+  <title>IFAA HAQAA - Aksiyoona Daldala Oomisha Qonnaa Harargee</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800;900&amp;family=DM+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "IFAA HAQAA Trading Company",
+    "image": "https://ifaahaqaa.com/logo.png",
+    "description": "Premium Harargee agricultural products trading company",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Markato Abdo Barenda",
+      "addressLocality": "Harar",
+      "addressCountry": "ET"
+    },
+    "telephone": "+251915514429",
+    "email": "aksiyoonaifaahaqaa@gmail.com",
+    "priceRange": "$$",
+    "sameAs": ["https://wa.me/251915514429"]
+  }
+  </script>
+  <style>
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(2deg); }
+        }
+        @keyframes leafDrift {
+            0% { transform: translateX(0) translateY(0) rotate(0deg); opacity: 0.7; }
+            25% { transform: translateX(30px) translateY(-50px) rotate(45deg); opacity: 1; }
+            50% { transform: translateX(-20px) translateY(-100px) rotate(90deg); opacity: 0.8; }
+            75% { transform: translateX(40px) translateY(-150px) rotate(135deg); opacity: 0.6; }
+            100% { transform: translateX(0) translateY(-200px) rotate(180deg); opacity: 0; }
+        }
+        @keyframes shimmer {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(100%); }
+        }
+        @keyframes pulse-glow {
+            0%, 100% { box-shadow: 0 0 20px rgba(194, 145, 52, 0.3); }
+            50% { box-shadow: 0 0 40px rgba(194, 145, 52, 0.6); }
+        }
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes heroParticles {
+            0% { transform: translate(0, 0) scale(1); opacity: 0.4; }
+            33% { transform: translate(50px, -80px) scale(1.2); opacity: 0.7; }
+            66% { transform: translate(-30px, -160px) scale(0.8); opacity: 0.5; }
+            100% { transform: translate(20px, -240px) scale(0.6); opacity: 0; }
+        }
+        @keyframes countUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .hero-bg {
+            background: linear-gradient(135deg, #1a3a1a 0%, #2d5016 20%, #1a4a2a 40%, #3d6b1f 60%, #2a5a10 80%, #1a3a1a 100%);
+            background-size: 400% 400%;
+            animation: gradientShift 12s ease infinite;
+        }
+        .hero-overlay {
+            background: radial-gradient(ellipse at 30% 50%, rgba(194, 145, 52, 0.15) 0%, transparent 60%),
+                        radial-gradient(ellipse at 70% 30%, rgba(34, 85, 34, 0.2) 0%, transparent 50%),
+                        linear-gradient(180deg, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.1) 50%, rgba(0,0,0,0.5) 100%);
+        }
+        .leaf-particle {
+            position: absolute;
+            width: 12px;
+            height: 20px;
+            background: linear-gradient(135deg, #4a8c2a, #6db33f);
+            border-radius: 0 50% 50% 50%;
+            animation: leafDrift 8s ease-in-out infinite;
+        }
+        .hero-particle {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: rgba(194, 145, 52, 0.6);
+            border-radius: 50%;
+            animation: heroParticles 6s ease-in-out infinite;
+        }
+        .card-hover {
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .card-hover:hover {
+            transform: translateY(-12px) scale(1.02);
+            box-shadow: 0 25px 60px rgba(0,0,0,0.15);
+        }
+        .nav-glass {
+            background: rgba(26, 58, 26, 0.85);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(194, 145, 52, 0.3);
+        }
+        .gold-shimmer {
+            position: relative;
+            overflow: hidden;
+        }
+        .gold-shimmer::after {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: linear-gradient(90deg, transparent, rgba(194, 145, 52, 0.2), transparent);
+            animation: shimmer 3s ease-in-out infinite;
+        }
+        .section-reveal {
+            animation: slideUp 0.8s ease forwards;
+        }
+        .product-card-img {
+            position: relative;
+            overflow: hidden;
+        }
+        .product-card-img::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(45deg, rgba(194,145,52,0.1), rgba(45,80,22,0.2));
+            z-index: 1;
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #c29134, #e8c55a, #c29134);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .btn-primary {
+            background: linear-gradient(135deg, #c29134, #a67b28);
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            background: linear-gradient(135deg, #d4a03e, #b8892e);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(194, 145, 52, 0.4);
+        }
+        .scroll-indicator {
+            animation: float 3s ease-in-out infinite;
+        }
+        .counter {
+            animation: countUp 0.8s ease forwards;
+        }
+        .testimonial-card {
+            background: rgba(255, 255, 255, 0.75);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(194, 145, 52, 0.2);
+        }
+        html { scroll-behavior: smooth; }
+    </style>
+  <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        forest: { 50: '#f0f7ed', 100: '#dcefd4', 200: '#b8dfaa', 300: '#8cc97a', 400: '#5fb34e', 500: '#3d8c2a', 600: '#2d6b1f', 700: '#1f5016', 800: '#1a3a1a', 900: '#0f2410' },
+                        gold: { 50: '#fdf9ef', 100: '#faf0d4', 200: '#f4dfa8', 300: '#ecc96f', 400: '#e8b840', 500: '#c29134', 600: '#a67b28', 700: '#8a6220', 800: '#6e4e1a', 900: '#523a14' }
+                    }
+                }
+            }
+        }
+    </script>
+  <style>body { box-sizing: border-box; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full bg-forest-50 font-['DM_Sans'] text-forest-800 overflow-x-hidden">
+  <div id="app" class="w-full h-full overflow-auto">
+   <!-- Navigation -->
+   <nav id="navbar" class="nav-glass fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="flex items-center justify-between h-16 sm:h-20">
+      <div class="flex items-center gap-3">
+       <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-gradient-to-br from-gold-400 to-gold-600 flex items-center justify-center shadow-lg" style="animation: pulse-glow 3s ease infinite;">
+        <span class="text-white font-bold text-sm sm:text-lg font-['Playfair_Display']">IH</span>
+       </div>
+       <div>
+        <h1 id="nav-title" class="text-white font-['Playfair_Display'] font-bold text-lg sm:text-xl">IFAA HAQAA</h1>
+        <p id="nav-tagline" class="text-gold-300 text-[10px] sm:text-xs tracking-wider">AKSIYOONA DALDALA</p>
+       </div>
+      </div>
+      <div class="hidden lg:flex items-center gap-8">
+       <a href="#home" class="nav-link text-white/80 hover:text-gold-300 transition-colors text-sm font-medium">Mana</a> <a href="#about" class="nav-link text-white/80 hover:text-gold-300 transition-colors text-sm font-medium">Waa'ee</a> <a href="#products" class="nav-link text-white/80 hover:text-gold-300 transition-colors text-sm font-medium">Oomisha</a> <a href="#testimonials" class="nav-link text-white/80 hover:text-gold-300 transition-colors text-sm font-medium">Ejjennoo</a> <a href="#contact" class="nav-link text-white/80 hover:text-gold-300 transition-colors text-sm font-medium">Quunnamtii</a>
+      </div>
+      <div class="flex items-center gap-3">
+       <select id="langSelect" class="bg-forest-700/50 text-white border border-gold-500/30 rounded-lg px-2 py-1 text-xs sm:text-sm focus:outline-none focus:border-gold-400"> <option value="om">Afaan Oromoo</option> <option value="am">አማርኛ</option> <option value="en">English</option> </select> <button id="mobileMenuBtn" class="lg:hidden text-white p-2"> <i data-lucide="menu" class="w-6 h-6"></i> </button>
+      </div>
+     </div>
+    </div><!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-forest-800/95 backdrop-blur-lg border-t border-gold-500/20">
+     <div class="px-4 py-4 flex flex-col gap-3">
+      <a href="#home" class="mobile-nav text-white/80 hover:text-gold-300 py-2 text-sm">Mana</a> <a href="#about" class="mobile-nav text-white/80 hover:text-gold-300 py-2 text-sm">Waa'ee</a> <a href="#products" class="mobile-nav text-white/80 hover:text-gold-300 py-2 text-sm">Oomisha</a> <a href="#testimonials" class="mobile-nav text-white/80 hover:text-gold-300 py-2 text-sm">Ejjennoo</a> <a href="#contact" class="mobile-nav text-white/80 hover:text-gold-300 py-2 text-sm">Quunnamtii</a>
+     </div>
+    </div>
+   </nav><!-- Hero Section -->
+<section id="home" class="relative h-full min-h-screen overflow-hidden">
+    
+    <!-- Background Video -->
+    <video autoplay muted loop playsinline 
+           poster="https://res.cloudinary.com/dnleeurnm/image/upload/v1780151860/IMG-20260528-WA0001_wydzn8.jpg"
+           class="absolute inset-0 w-full h-full object-cover">
+        <source src="https://res.cloudinary.com/dnleeurnm/video/upload/v1779474123/XRecorder_Edited_20260522_02_pf48qk.mp4" 
+                type="video/mp4">
+    </video>
+
+    <!-- Dark Overlay -->
+    <div class="absolute inset-0 bg-black/45"></div>
+    
+    <!-- Extra Gradient Overlay for better text readability -->
+    <div class="hero-overlay absolute inset-0"></div>
+
+    <div class="relative z-10 h-full flex items-center justify-center px-4 pt-20">
+        <div class="text-center max-w-4xl mx-auto section-reveal">
+            
+            <!-- Your New Logo -->
+            <div class="mb-6 inline-block">
+                <img src="https://res.cloudinary.com/dnleeurnm/image/upload/v1780151860/IMG-20260528-WA0001_wydzn8.jpg" 
+                     alt="IFAA HAQAA Logo" 
+                     class="w-32 h-32 sm:w-40 sm:h-40 mx-auto drop-shadow-2xl rounded-full border-4 border-white/30">
+            </div>
+
+            <!-- Main Title -->
+            <h1 class="font-['Playfair_Display'] text-4xl sm:text-6xl lg:text-7xl font-bold text-white mb-3 leading-tight">
+                IFAA <span class="text-gradient">HAQAA</span>
+            </h1>
+            
+            <p class="text-gold-200 text-lg sm:text-2xl lg:text-3xl font-light mb-2">
+                Waldhaa Aksiyoona Daldala Oomisha Qonnaa
+            </p>
+            
+            <p class="text-white/80 text-base sm:text-lg max-w-2xl mx-auto mb-10">
+                Premium Harargee Khat, Jimaa, Yellow Coffee & Fresh Meat
+            </p>
+
+            <!-- Buttons -->
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="#products" 
+                   class="btn-primary px-8 py-4 rounded-full text-white font-semibold text-base inline-flex items-center gap-3 gold-shimmer">
+                    <i data-lucide="package" class="w-5 h-5"></i>
+                    <span>Oomisha Keenya</span>
+                </a>
+                
+                <a href="#contact" 
+                   class="px-8 py-4 rounded-full border-2 border-gold-300 text-white hover:bg-white/10 transition-all font-semibold text-base inline-flex items-center gap-3">
+                    <i data-lucide="phone" class="w-5 h-5"></i>
+                    <span>Nu Quunnamaa</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 scroll-indicator">
+        <a href="#about" class="text-white/60 hover:text-gold-300 transition-colors">
+            <i data-lucide="chevrons-down" class="w-8 h-8"></i>
+        </a>
+    </div>
+</section><!-- Stats Bar with Animated Counters -->
+   <section class="bg-forest-800 py-6 border-y border-gold-500/20">
+    <div class="max-w-7xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+     <div class="counter">
+      <p class="text-gold-400 font-['Playfair_Display'] text-2xl sm:text-3xl font-bold" data-count="10">0</p>
+      <p id="stat1" class="text-white/60 text-xs sm:text-sm mt-1">Waggaa Muuxannoo</p>
+     </div>
+     <div class="counter" style="animation-delay: 0.1s;">
+      <p class="text-gold-400 font-['Playfair_Display'] text-2xl sm:text-3xl font-bold" data-count="4">0</p>
+      <p id="stat2" class="text-white/60 text-xs sm:text-sm mt-1">Oomisha Filatamaa</p>
+     </div>
+     <div class="counter" style="animation-delay: 0.2s;">
+      <p class="text-gold-400 font-['Playfair_Display'] text-2xl sm:text-3xl font-bold" data-count="500">0</p>
+      <p id="stat3" class="text-white/60 text-xs sm:text-sm mt-1">Maamiltoota</p>
+     </div>
+     <div class="counter" style="animation-delay: 0.3s;">
+      <p class="text-gold-400 font-['Playfair_Display'] text-2xl sm:text-3xl font-bold" data-count="100">0</p>
+      <p id="stat4" class="text-white/60 text-xs sm:text-sm mt-1">Qulqullina</p>
+     </div>
+    </div>
+   </section><!-- About Section -->
+   <section id="about" class="py-16 sm:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="grid lg:grid-cols-2 gap-12 items-center">
+      <div>
+       <p class="text-gold-500 font-semibold text-sm tracking-widest uppercase mb-3" id="aboutTag">Waa'ee Keenya</p>
+       <h2 id="aboutTitle" class="font-['Playfair_Display'] text-3xl sm:text-4xl lg:text-5xl font-bold text-forest-800 mb-6">Aksiyoona Daldala Oomisha Qonnaa <span class="text-gradient">Harargee</span></h2>
+       <p id="aboutDesc" class="text-forest-600 text-base sm:text-lg leading-relaxed mb-6">IFAA HAQAA aksiyoona daldala oomisha qonnaa Harargee keessatti beekamaa ta'edha. Oomisha qonnaa qulqulluu fi filatamaa kan akka Khat (Jimaa), Buna Keelloo Harargee, fi Sangaa Foonii daldaluun maamiltoota keenyaaf ni dhiheessina. Muuxannoo waggootii hedduun, qulqullina fi tajaajila gaarii kennuudhaan beekamna.</p>
+       <div class="grid grid-cols-2 gap-4 mb-6">
+        <div class="flex items-start gap-3">
+         <div class="w-10 h-10 rounded-lg bg-forest-100 flex items-center justify-center flex-shrink-0">
+          <i data-lucide="shield-check" class="w-5 h-5 text-forest-600"></i>
+         </div>
+         <div>
+          <p id="feat1" class="font-semibold text-sm text-forest-800">Qulqullina Olaanaa</p>
+          <p class="text-forest-500 text-xs">Premium Quality</p>
+         </div>
+        </div>
+        <div class="flex items-start gap-3">
+         <div class="w-10 h-10 rounded-lg bg-forest-100 flex items-center justify-center flex-shrink-0">
+          <i data-lucide="truck" class="w-5 h-5 text-forest-600"></i>
+         </div>
+         <div>
+          <p id="feat2" class="font-semibold text-sm text-forest-800">Geejjiba Ariifataa</p>
+          <p class="text-forest-500 text-xs">Fast Delivery</p>
+         </div>
+        </div>
+        <div class="flex items-start gap-3">
+         <div class="w-10 h-10 rounded-lg bg-forest-100 flex items-center justify-center flex-shrink-0">
+          <i data-lucide="handshake" class="w-5 h-5 text-forest-600"></i>
+         </div>
+         <div>
+          <p id="feat3" class="font-semibold text-sm text-forest-800">Amanamummaa</p>
+          <p class="text-forest-500 text-xs">Trustworthy</p>
+         </div>
+        </div>
+        <div class="flex items-start gap-3">
+         <div class="w-10 h-10 rounded-lg bg-forest-100 flex items-center justify-center flex-shrink-0">
+          <i data-lucide="award" class="w-5 h-5 text-forest-600"></i>
+         </div>
+         <div>
+          <p id="feat4" class="font-semibold text-sm text-forest-800">Gatii Madaalawaa</p>
+          <p class="text-forest-500 text-xs">Fair Pricing</p>
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="relative">
+       <div class="aspect-square rounded-3xl bg-gradient-to-br from-forest-200 to-forest-300 overflow-hidden relative">
+        <svg viewbox="0 0 400 400" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+         <defs>
+          <lineargradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+           <stop offset="0%" style="stop-color:#4a8c2a" />
+           <stop offset="100%" style="stop-color:#2d6b1f" />
+          </lineargradient>
+          <lineargradient id="stemGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+           <stop offset="0%" style="stop-color:#6b4423" />
+           <stop offset="100%" style="stop-color:#3d2815" />
+          </lineargradient>
+         </defs> <rect fill="#e8f5e0" width="400" height="400" rx="24" /> <path d="M200 380 Q190 300 200 220 Q210 140 195 60" stroke="url(#stemGrad)" stroke-width="6" fill="none" /> <path d="M200 300 Q160 270 140 220" stroke="url(#stemGrad)" stroke-width="4" fill="none" /> <path d="M200 260 Q240 230 260 180" stroke="url(#stemGrad)" stroke-width="4" fill="none" /> <ellipse cx="150" cy="180" rx="35" ry="55" fill="url(#leafGrad)" transform="rotate(-20 150 180)" opacity="0.9" /> <ellipse cx="250" cy="150" rx="30" ry="50" fill="url(#leafGrad)" transform="rotate(15 250 150)" opacity="0.85" /> <ellipse cx="180" cy="120" rx="28" ry="45" fill="url(#leafGrad)" transform="rotate(-10 180 120)" opacity="0.9" /> <ellipse cx="220" cy="100" rx="25" ry="40" fill="url(#leafGrad)" transform="rotate(5 220 100)" opacity="0.8" /> <ellipse cx="195" cy="70" rx="20" ry="35" fill="#5fa83a" transform="rotate(-5 195 70)" opacity="0.95" /> <line x1="150" y1="140" x2="150" y2="220" stroke="#3a6b1f" stroke-width="1" opacity="0.4" transform="rotate(-20 150 180)" /> <line x1="250" y1="110" x2="250" y2="190" stroke="#3a6b1f" stroke-width="1" opacity="0.4" transform="rotate(15 250 150)" /> <ellipse cx="310" cy="320" rx="12" ry="16" fill="#8B5E34" transform="rotate(20 310 320)" /> <line x1="310" y1="308" x2="310" y2="332" stroke="#5a3a1f" stroke-width="1.5" transform="rotate(20 310 320)" /> <ellipse cx="335" cy="340" rx="11" ry="15" fill="#a0693a" transform="rotate(-10 335 340)" /> <line x1="335" y1="328" x2="335" y2="352" stroke="#5a3a1f" stroke-width="1.5" transform="rotate(-10 335 340)" /> <text x="200" y="370" text-anchor="middle" font-family="Playfair Display" font-size="16" fill="#2d6b1f" opacity="0.6">
+          Harargee Premium
+         </text>
+        </svg>
+       </div>
+       <div class="absolute -bottom-4 -right-4 w-24 h-24 bg-gold-400 rounded-2xl flex items-center justify-center shadow-xl" style="animation: float 4s ease-in-out infinite;">
+        <div class="text-center">
+         <p class="text-white font-bold text-xl font-['Playfair_Display']">A+</p>
+         <p class="text-white/80 text-[10px]">Grade</p>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Products Section -->
+   <section id="products" class="py-16 sm:py-24 bg-forest-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="text-center mb-14">
+      <p class="text-gold-500 font-semibold text-sm tracking-widest uppercase mb-3" id="prodTag">Oomisha Keenya</p>
+      <h2 id="prodTitle" class="font-['Playfair_Display'] text-3xl sm:text-4xl lg:text-5xl font-bold text-forest-800 mb-4">Oomisha Qonnaa <span class="text-gradient">Filatamaa</span></h2>
+      <p id="prodDesc" class="text-forest-600 max-w-2xl mx-auto">Oomisha qonnaa Harargee irraa filatamanii fi qulqulluun isiniif dhihaatu</p>
+     </div>
+     <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="card-hover bg-white rounded-2xl overflow-hidden shadow-md border border-forest-100">
+       <div class="product-card-img h-48 bg-gradient-to-br from-green-600 to-green-800 flex items-center justify-center relative">
+        <svg viewbox="0 0 100 100" class="w-20 h-20 relative z-10">
+         <ellipse cx="50" cy="40" rx="18" ry="30" fill="#5fa83a" transform="rotate(-10 50 40)" /> <ellipse cx="65" cy="45" rx="15" ry="25" fill="#4a8c2a" transform="rotate(10 65 45)" /> <ellipse cx="40" cy="50" rx="14" ry="24" fill="#6db33f" transform="rotate(-15 40 50)" /> <line x1="50" y1="65" x2="50" y2="95" stroke="#5a3a1f" stroke-width="3" />
+        </svg>
+        <div class="absolute top-3 right-3 bg-gold-400 text-white text-[10px] font-bold px-2 py-1 rounded-full z-10">
+         PREMIUM
+        </div>
+       </div>
+       <div class="p-5">
+        <h3 class="font-['Playfair_Display'] font-bold text-lg text-forest-800 mb-1">Khat (Jimaa)</h3>
+        <p id="prod1Desc" class="text-forest-500 text-sm mb-3">Jimaa Harargee qulqulluu fi qabbanaawaa filatamaa</p>
+        <div class="flex items-center gap-1">
+         <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i> <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i> <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i> <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i> <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i>
+        </div>
+       </div>
+      </div>
+      <div class="card-hover bg-white rounded-2xl overflow-hidden shadow-md border border-forest-100">
+       <div class="product-card-img h-48 bg-gradient-to-br from-emerald-500 to-emerald-700 flex items-center justify-center relative">
+        <svg viewbox="0 0 100 100" class="w-20 h-20 relative z-10">
+         <ellipse cx="50" cy="35" rx="20" ry="28" fill="#3d8c2a" /> <ellipse cx="35" cy="50" rx="16" ry="24" fill="#5fa83a" transform="rotate(-20 35 50)" /> <ellipse cx="65" cy="48" rx="16" ry="24" fill="#4a8c2a" transform="rotate(20 65 48)" /> <circle cx="50" cy="30" r="4" fill="#c29134" opacity="0.8" />
+        </svg>
+        <div class="absolute top-3 right-3 bg-emerald-900 text-white text-[10px] font-bold px-2 py-1 rounded-full z-10">
+         SPECIAL
+        </div>
+       </div>
+       <div class="p-5">
+        <h3 class="font-['Playfair_Display'] font-bold text-lg text-forest-800 mb-1">Jimaa Addaa</h3>
+        <p id="prod2Desc" class="text-forest-500 text-sm mb-3">Jimaa addaa Harargee kan muuxannoo addaa qabu</p>
+        <div class="flex items-center gap-1">
+         <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i> <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i> <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i> <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i> <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i>
+        </div>
+       </div>
+      </div>
+      <div class="card-hover bg-white rounded-2xl overflow-hidden shadow-md border border-forest-100">
+       <div class="product-card-img h-48 bg-gradient-to-br from-amber-700 to-amber-900 flex items-center justify-center relative">
+        <svg viewbox="0 0 100 100" class="w-20 h-20 relative z-10">
+         <ellipse cx="40" cy="55" rx="14" ry="18" fill="#c29134" /> <line x1="40" y1="40" x2="40" y2="70" stroke="#8a6220" stroke-width="2" /> <ellipse cx="60" cy="50" rx="13" ry="17" fill="#a67b28" /> <line x1="60" y1="36" x2="60" y2="64" stroke="#6e4e1a" stroke-width="2" /> <ellipse cx="50" cy="65" rx="12" ry="15" fill="#d4a03e" /> <line x1="50" y1="53" x2="50" y2="77" stroke="#8a6220" stroke-width="2" /> <path d="M45 25 Q48 20 45 15" stroke="#fff" stroke-width="1.5" fill="none" opacity="0.6" /> <path d="M55 28 Q58 22 55 17" stroke="#fff" stroke-width="1.5" fill="none" opacity="0.6" />
+        </svg>
+        <div class="absolute top-3 right-3 bg-amber-400 text-amber-900 text-[10px] font-bold px-2 py-1 rounded-full z-10">
+         YELLOW
+        </div>
+       </div>
+       <div class="p-5">
+        <h3 class="font-['Playfair_Display'] font-bold text-lg text-forest-800 mb-1">Buna Keelloo Harargee</h3>
+        <p id="prod3Desc" class="text-forest-500 text-sm mb-3">Buna keelloo Harargee urgaa'aa fi mi'aawaa</p>
+        <div class="flex items-center gap-1">
+         <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i> <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i> <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i> <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i> <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i>
+        </div>
+       </div>
+      </div>
+      <div class="card-hover bg-white rounded-2xl overflow-hidden shadow-md border border-forest-100">
+       <div class="product-card-img h-48 bg-gradient-to-br from-red-700 to-red-900 flex items-center justify-center relative">
+        <svg viewbox="0 0 100 100" class="w-20 h-20 relative z-10">
+         <rect x="30" y="40" width="40" height="35" rx="3" fill="#d4564a" /> <rect x="33" y="43" width="34" height="29" rx="2" fill="#e87c72" /> <line x1="50" y1="43" x2="50" y2="72" stroke="#fff" stroke-width="0.5" opacity="0.3" /> <line x1="33" y1="57" x2="67" y2="57" stroke="#fff" stroke-width="0.5" opacity="0.3" /> <rect x="35" y="35" width="30" height="5" rx="2" fill="#8B4513" />
+        </svg>
+        <div class="absolute top-3 right-3 bg-red-400 text-white text-[10px] font-bold px-2 py-1 rounded-full z-10">
+         FRESH
+        </div>
+       </div>
+       <div class="p-5">
+        <h3 class="font-['Playfair_Display'] font-bold text-lg text-forest-800 mb-1">Sangaa Foonii</h3>
+        <p id="prod4Desc" class="text-forest-500 text-sm mb-3">Foon qulqulluu fi qabbanaawaa Harargee</p>
+        <div class="flex items-center gap-1">
+         <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i> <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i> <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i> <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i> <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Why Choose Us -->
+   <section class="py-16 sm:py-24 bg-forest-800 relative overflow-hidden">
+    <div class="absolute inset-0 opacity-10">
+     <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+      <pattern id="dots" x="0" y="0" width="40" height="40" patternunits="userSpaceOnUse">
+       <circle cx="20" cy="20" r="2" fill="#c29134" />
+      </pattern> <rect width="100%" height="100%" fill="url(#dots)" />
+     </svg>
+    </div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="text-center mb-14">
+      <p class="text-gold-400 font-semibold text-sm tracking-widest uppercase mb-3" id="whyTag">Maaliif Nu Filattan?</p>
+      <h2 id="whyTitle" class="font-['Playfair_Display'] text-3xl sm:text-4xl font-bold text-white mb-4">Cimina <span class="text-gradient">Keenya</span></h2>
+     </div>
+     <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div class="bg-forest-700/50 backdrop-blur rounded-2xl p-6 border border-forest-600/50 hover:border-gold-500/30 transition-all">
+       <div class="w-14 h-14 rounded-xl bg-gold-400/20 flex items-center justify-center mb-4">
+        <i data-lucide="leaf" class="w-7 h-7 text-gold-400"></i>
+       </div>
+       <h3 class="text-white font-semibold text-lg mb-2" id="why1Title">Oomisha Uumamaa</h3>
+       <p class="text-white/60 text-sm" id="why1Desc">Oomisha keenya hundi uumamaa fi kemikaalii malee kan oomishame dha</p>
+      </div>
+      <div class="bg-forest-700/50 backdrop-blur rounded-2xl p-6 border border-forest-600/50 hover:border-gold-500/30 transition-all">
+       <div class="w-14 h-14 rounded-xl bg-gold-400/20 flex items-center justify-center mb-4">
+        <i data-lucide="clock" class="w-7 h-7 text-gold-400"></i>
+       </div>
+       <h3 class="text-white font-semibold text-lg mb-2" id="why2Title">Yeroo Irratti</h3>
+       <p class="text-white/60 text-sm" id="why2Desc">Oomisha keessan yeroo irratti qabbanaawaadhaan isiniif geessina</p>
+      </div>
+      <div class="bg-forest-700/50 backdrop-blur rounded-2xl p-6 border border-forest-600/50 hover:border-gold-500/30 transition-all">
+       <div class="w-14 h-14 rounded-xl bg-gold-400/20 flex items-center justify-center mb-4">
+        <i data-lucide="users" class="w-7 h-7 text-gold-400"></i>
+       </div>
+       <h3 class="text-white font-semibold text-lg mb-2" id="why3Title">Tajaajila Gaarii</h3>
+       <p class="text-white/60 text-sm" id="why3Desc">Maamiltoota keenyaaf tajaajila olaanaa fi kabajaan kennina</p>
+      </div>
+     </div>
+    </div>
+   </section><!-- Testimonials Section -->
+   <section id="testimonials" class="py-16 sm:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="text-center mb-14">
+      <p class="text-gold-500 font-semibold text-sm tracking-widest uppercase mb-3" id="testTag">Ejjennoo Maamiltoota</p>
+      <h2 id="testTitle" class="font-['Playfair_Display'] text-3xl sm:text-4xl lg:text-5xl font-bold text-forest-800 mb-4">Maal Jedhan <span class="text-gradient">Maamiltuun Keenya</span></h2>
+     </div>
+     <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="testimonial-card rounded-2xl p-6 border border-forest-100 hover:shadow-lg transition-all">
+       <div class="flex items-center gap-1 mb-4"><i data-lucide="star" class="w-5 h-5 text-gold-400 fill-gold-400"></i> <i data-lucide="star" class="w-5 h-5 text-gold-400 fill-gold-400"></i> <i data-lucide="star" class="w-5 h-5 text-gold-400 fill-gold-400"></i> <i data-lucide="star" class="w-5 h-5 text-gold-400 fill-gold-400"></i> <i data-lucide="star" class="w-5 h-5 text-gold-400 fill-gold-400"></i>
+       </div>
+       <p class="text-forest-700 mb-4 italic text-sm">"Oomisha IFAA HAQAA qulqullina guddaa fi qabbanaawaa odeeffama. Tajaajila isaaniis fudhattu ila'a!"</p>
+       <div class="flex items-center gap-3">
+        <div class="w-12 h-12 rounded-full bg-gradient-to-br from-gold-400 to-gold-600 flex items-center justify-center text-white font-bold">
+         A
+        </div>
+        <div>
+         <p class="font-semibold text-forest-800 text-sm">Ahmed Mohamud</p>
+         <p class="text-forest-500 text-xs">Daldalaa Harargee</p>
+        </div>
+       </div>
+      </div>
+      <div class="testimonial-card rounded-2xl p-6 border border-forest-100 hover:shadow-lg transition-all">
+       <div class="flex items-center gap-1 mb-4"><i data-lucide="star" class="w-5 h-5 text-gold-400 fill-gold-400"></i> <i data-lucide="star" class="w-5 h-5 text-gold-400 fill-gold-400"></i> <i data-lucide="star" class="w-5 h-5 text-gold-400 fill-gold-400"></i> <i data-lucide="star" class="w-5 h-5 text-gold-400 fill-gold-400"></i> <i data-lucide="star" class="w-5 h-5 text-gold-400 fill-gold-400"></i>
+       </div>
+       <p class="text-forest-700 mb-4 italic text-sm">"Muuxannoo walii gale fi tajaajila gaarii. Maal isaanii amanesiisa jidha haa dubbatu!"</p>
+       <div class="flex items-center gap-3">
+        <div class="w-12 h-12 rounded-full bg-gradient-to-br from-forest-600 to-forest-800 flex items-center justify-center text-white font-bold">
+         F
+        </div>
+        <div>
+         <p class="font-semibold text-forest-800 text-sm">Fatima Hassan</p>
+         <p class="text-forest-500 text-xs">Olaanoo Daldala</p>
+        </div>
+       </div>
+      </div>
+      <div class="testimonial-card rounded-2xl p-6 border border-forest-100 hover:shadow-lg transition-all">
+       <div class="flex items-center gap-1 mb-4"><i data-lucide="star" class="w-5 h-5 text-gold-400 fill-gold-400"></i> <i data-lucide="star" class="w-5 h-5 text-gold-400 fill-gold-400"></i> <i data-lucide="star" class="w-5 h-5 text-gold-400 fill-gold-400"></i> <i data-lucide="star" class="w-5 h-5 text-gold-400 fill-gold-400"></i> <i data-lucide="star" class="w-5 h-5 text-gold-400 fill-gold-400"></i>
+       </div>
+       <p class="text-forest-700 mb-4 italic text-sm">"Oomisha isaaniif dhaaf qabbanaawaa fi ariifataa dha. Waggaa hedduudhaaf tajaajila keenyaf ni galle!"</p>
+       <div class="flex items-center gap-3">
+        <div class="w-12 h-12 rounded-full bg-gradient-to-br from-gold-300 to-gold-500 flex items-center justify-center text-white font-bold">
+         M
+        </div>
+        <div>
+         <p class="font-semibold text-forest-800 text-sm">Mohammed Ali</p>
+         <p class="text-forest-500 text-xs">Daldalaadha Jimaa</p>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Wholesale Section -->
+   <section id="wholesale" class="py-16 sm:py-24 bg-forest-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="grid lg:grid-cols-2 gap-12 items-center">
+      <div>
+       <p class="text-gold-500 font-semibold text-sm tracking-widest uppercase mb-3" id="wholesaleTag">Daldala Guddaa</p>
+       <h2 id="wholesaleTitle" class="font-['Playfair_Display'] text-3xl sm:text-4xl lg:text-5xl font-bold text-forest-800 mb-6">Ajaja Daldala <span class="text-gradient">Guddaa</span></h2>
+       <p class="text-forest-600 text-base sm:text-lg leading-relaxed mb-6">Ajaja daldala guddaa fi komaa yoo qabaattan, karoora addaa kennuun isiniif deggareeffadha. Gatii gaarii, haamsa ariifataa fi hantaa midhaa qabuunis gorsina.</p>
+       <ul class="space-y-4 mb-8">
+        <li class="flex items-center gap-3">
+         <div class="w-6 h-6 rounded-full bg-gold-400/20 flex items-center justify-center">
+          <i data-lucide="check" class="w-4 h-4 text-gold-500"></i>
+         </div><span class="text-forest-700">Gatii Daldala Guddaa Madaalawaa</span></li>
+        <li class="flex items-center gap-3">
+         <div class="w-6 h-6 rounded-full bg-gold-400/20 flex items-center justify-center">
+          <i data-lucide="check" class="w-4 h-4 text-gold-500"></i>
+         </div><span class="text-forest-700">Oomisha Sarara Qulqullaa</span></li>
+        <li class="flex items-center gap-3">
+         <div class="w-6 h-6 rounded-full bg-gold-400/20 flex items-center justify-center">
+          <i data-lucide="check" class="w-4 h-4 text-gold-500"></i>
+         </div><span class="text-forest-700">Tajaajila Daldalaadha Arjoomin</span></li>
+        <li class="flex items-center gap-3">
+         <div class="w-6 h-6 rounded-full bg-gold-400/20 flex items-center justify-center">
+          <i data-lucide="check" class="w-4 h-4 text-gold-500"></i>
+         </div><span class="text-forest-700">Galmee Daldalaa Ammaa</span></li>
+       </ul><a href="#contact" class="btn-primary px-8 py-4 rounded-full text-white font-semibold inline-flex items-center gap-2 gold-shimmer"><i data-lucide="send" class="w-5 h-5"></i> <span id="wholesaleBtn">Ajaja Galmachiisi</span> </a>
+      </div>
+      <div class="bg-gradient-to-br from-forest-700 to-forest-900 rounded-3xl p-8 text-white">
+       <h3 class="font-['Playfair_Display'] text-2xl font-bold mb-6">Gatii Daldala Guddaa</h3>
+       <div class="space-y-4">
+        <div class="flex justify-between items-center pb-4 border-b border-forest-600/30"><span>Khat (Jimaa)</span> <span class="font-bold text-gold-300">Karaa Quunnamtii</span>
+        </div>
+        <div class="flex justify-between items-center pb-4 border-b border-forest-600/30"><span>Buna Keelloo Harargee</span> <span class="font-bold text-gold-300">Karaa Quunnamtii</span>
+        </div>
+        <div class="flex justify-between items-center pb-4 border-b border-forest-600/30"><span>Sangaa Foonii</span> <span class="font-bold text-gold-300">Karaa Quunnamtii</span>
+        </div>
+        <div class="flex justify-between items-center"><span>Jimaa Addaa</span> <span class="font-bold text-gold-300">Karaa Quunnamtii</span>
+        </div>
+       </div>
+       <div class="mt-8 p-4 bg-gold-500/20 rounded-lg border border-gold-500/30">
+        <p class="text-sm text-white/80">Gatiin daldala guddaa kan baay'ee ol te'aa, barbaachisuu keessan irratti hundaa'a.</p>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Contact Section -->
+   <section id="contact" class="py-16 sm:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="text-center mb-14">
+      <p class="text-gold-500 font-semibold text-sm tracking-widest uppercase mb-3" id="contactTag">Quunnamtii</p>
+      <h2 id="contactTitle" class="font-['Playfair_Display'] text-3xl sm:text-4xl lg:text-5xl font-bold text-forest-800 mb-4">Nu <span class="text-gradient">Quunnamaa</span></h2>
+      <p id="contactDesc" class="text-forest-600 max-w-xl mx-auto">Gaaffii yookiin ajaja yoo qabaattan, karaa armaan gadiitiin nu quunnamaa</p>
+     </div>
+     <div class="grid lg:grid-cols-2 gap-10">
+      <div class="space-y-6">
+       <div class="flex items-start gap-4 p-5 rounded-xl bg-forest-50 border border-forest-100">
+        <div class="w-12 h-12 rounded-xl bg-forest-600 flex items-center justify-center flex-shrink-0">
+         <i data-lucide="map-pin" class="w-6 h-6 text-white"></i>
+        </div>
+        <div>
+         <h4 class="font-semibold text-forest-800" id="locLabel">Bakka</h4>
+         <p id="contact-address-display" class="text-forest-600 text-sm">Markato Abdo Barenda, Harar, Ethiopia</p>
+        </div>
+       </div>
+       <div class="flex items-start gap-4 p-5 rounded-xl bg-forest-50 border border-forest-100">
+        <div class="w-12 h-12 rounded-xl bg-forest-600 flex items-center justify-center flex-shrink-0">
+         <i data-lucide="phone" class="w-6 h-6 text-white"></i>
+        </div>
+        <div>
+         <h4 class="font-semibold text-forest-800" id="phoneLabel">Bilbila</h4>
+         <p id="contact-phone-display" class="text-forest-600 text-sm">+251 915 514 429</p>
+        </div>
+       </div>
+       <div class="flex items-start gap-4 p-5 rounded-xl bg-forest-50 border border-forest-100">
+        <div class="w-12 h-12 rounded-xl bg-forest-600 flex items-center justify-center flex-shrink-0">
+         <i data-lucide="mail" class="w-6 h-6 text-white"></i>
+        </div>
+        <div>
+         <h4 class="font-semibold text-forest-800" id="emailLabel">Imeelii</h4>
+         <p id="contact-email-display" class="text-forest-600 text-sm">aksiyoonaifaahaqaa@gmail.com</p>
+        </div>
+       </div>
+       <div class="flex items-start gap-4 p-5 rounded-xl bg-forest-50 border border-forest-100">
+        <div class="w-12 h-12 rounded-xl bg-forest-600 flex items-center justify-center flex-shrink-0">
+         <i data-lucide="clock" class="w-6 h-6 text-white"></i>
+        </div>
+        <div>
+         <h4 class="font-semibold text-forest-800" id="hoursLabel">Sa'aatii Hojii</h4>
+         <p class="text-forest-600 text-sm" id="hoursText">Wiixata - Sambata: 8:00 AM - 6:00 PM</p>
+        </div>
+       </div>
+      </div>
+      <div class="bg-forest-50 rounded-2xl p-6 sm:p-8 border border-forest-100">
+       <h3 id="formTitle" class="font-['Playfair_Display'] text-xl font-bold text-forest-800 mb-6">Ergaa Nu Ergaa</h3>
+       <form id="contactForm" class="space-y-4">
+        <div>
+         <label for="name" class="block text-sm font-medium text-forest-700 mb-1" id="nameLabel">Maqaa</label> <input type="text" id="name" class="w-full px-4 py-3 rounded-xl border border-forest-200 focus:border-gold-400 focus:ring-2 focus:ring-gold-400/20 outline-none transition-all bg-white text-sm" placeholder="Maqaa keessan" required>
+        </div>
+        <div>
+         <label for="phone-input" class="block text-sm font-medium text-forest-700 mb-1" id="phoneFormLabel">Bilbila</label> <input type="tel" id="phone-input" class="w-full px-4 py-3 rounded-xl border border-forest-200 focus:border-gold-400 focus:ring-2 focus:ring-gold-400/20 outline-none transition-all bg-white text-sm" placeholder="+251..." required>
+        </div>
+        <div>
+         <label for="message" class="block text-sm font-medium text-forest-700 mb-1" id="msgLabel">Ergaa</label> <textarea id="message" rows="4" class="w-full px-4 py-3 rounded-xl border border-forest-200 focus:border-gold-400 focus:ring-2 focus:ring-gold-400/20 outline-none transition-all bg-white text-sm resize-none" placeholder="Ergaa keessan barreessaa..." required></textarea>
+        </div><button type="submit" class="btn-primary w-full py-3 rounded-xl text-white font-semibold text-sm flex items-center justify-center gap-2"> <i data-lucide="send" class="w-4 h-4"></i> <span id="sendBtn">Ergaa Ergi</span> </button>
+        <div id="formSuccess" class="hidden bg-green-50 border border-green-200 rounded-xl p-4 text-green-700 text-sm text-center">
+         <i data-lucide="check-circle" class="w-5 h-5 inline mr-2"></i> <span id="successMsg">Ergaan keessan milkaa'inaan ergameera!</span>
+        </div>
+       </form>
+      </div>
+     </div>
+    </div>
+   </section><!-- Footer -->
+   <footer class="bg-forest-900 pt-12 pb-6">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-forest-700/50">
+      <div>
+       <div class="flex items-center gap-3 mb-4">
+        <div class="w-10 h-10 rounded-full bg-gradient-to-br from-gold-400 to-gold-600 flex items-center justify-center">
+         <span class="text-white font-bold font-['Playfair_Display']">IH</span>
+        </div><span class="text-white font-['Playfair_Display'] font-bold text-lg">IFAA HAQAA</span>
+       </div>
+       <p class="text-white/50 text-sm leading-relaxed" id="footerAbout">Aksiyoona daldala oomisha qonnaa Harargee. Qulqullina fi tajaajila gaarii.</p>
+      </div>
+      <div>
+       <h4 class="text-white font-semibold mb-4" id="footerProducts">Oomisha</h4>
+       <ul class="space-y-2 text-white/50 text-sm">
+        <li>Khat (Jimaa)</li>
+        <li>Jimaa Addaa</li>
+        <li>Buna Keelloo Harargee</li>
+        <li>Sangaa Foonii</li>
+       </ul>
+      </div>
+      <div>
+       <h4 class="text-white font-semibold mb-4" id="footerLinks">Geessituu</h4>
+       <ul class="space-y-2 text-white/50 text-sm">
+        <li><a href="#home" class="hover:text-gold-300 transition-colors">Mana</a></li>
+        <li><a href="#about" class="hover:text-gold-300 transition-colors">Waa'ee</a></li>
+        <li><a href="#products" class="hover:text-gold-300 transition-colors">Oomisha</a></li>
+        <li><a href="#contact" class="hover:text-gold-300 transition-colors">Quunnamtii</a></li>
+       </ul>
+      </div>
+      <div>
+       <h4 class="text-white font-semibold mb-4" id="footerContact">Quunnamtii</h4>
+       <ul class="space-y-2 text-white/50 text-sm">
+        <li class="flex items-center gap-2"><i data-lucide="phone" class="w-4 h-4"></i>+251 915 514 429</li>
+        <li class="flex items-center gap-2"><i data-lucide="mail" class="w-4 h-4"></i>aksiyoonaifaahaqaa@gmail.com</li>
+        <li class="flex items-center gap-2"><i data-lucide="map-pin" class="w-4 h-4"></i>Markato Abdo Barenda</li>
+       </ul>
+      </div>
+     </div>
+     <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="text-white/40 text-xs">© 2024 IFAA HAQAA. Mirgi Qabiyyee Seeraan Eegama.</p>
+      <p class="text-white/40 text-xs">Developed by <span class="text-gold-400 font-medium">NIBRAS AHMED</span></p>
+     </div>
+    </div>
+   </footer><!-- WhatsApp Floating Button --> <a id="whatsappBtn" href="https://wa.me/251915514429" target="_blank" rel="noopener noreferrer" class="fixed bottom-6 right-6 z-50 bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-2xl transition-all hover:scale-110 will-change-transform" title="Contact on WhatsApp"> <i data-lucide="message-circle" class="w-6 h-6"></i> </a>
+  </div>
+  <script>
+    // Animated counters
+    function animateCounters() {
+      document.querySelectorAll('[data-count]').forEach(el => {
+        const target = parseInt(el.getAttribute('data-count'));
+        let current = 0;
+        const increment = target / 30;
+        const timer = setInterval(() => {
+          current += increment;
+          if (current >= target) {
+            el.textContent = target;
+            clearInterval(timer);
+          } else {
+            el.textContent = Math.floor(current);
+          }
+        }, 50);
+      });
+    }
+
+    // Navbar scroll effect
+    window.addEventListener('scroll', () => {
+        const nav = document.getElementById('navbar');
+        if (window.scrollY > 50) {
+            nav.classList.add('shadow-2xl', 'bg-opacity-95');
+        } else {
+            nav.classList.remove('shadow-2xl', 'bg-opacity-95');
+        }
+    });
+
+    // Multilingual content
+    const translations = {
+        om: {
+            nav: ['Mana', 'Waa\'ee', 'Oomisha', 'Ejjennoo', 'Quunnamtii'],
+            heroSubtitle: 'Aksiyoona Daldala Oomisha Qonnaa',
+            heroDesc: 'Oomisha Qonnaa Harargee Filatamaa — Khat, Jimaa, Buna Harargee, fi Sangaa Foonii',
+            heroBtn1: 'Oomisha Keenya', heroBtn2: 'Nu Quunnamaa',
+            stats: ['Waggaa Muuxannoo', 'Oomisha Filatamaa', 'Maamiltoota', 'Qulqullina'],
+            aboutTag: 'Waa\'ee Keenya',
+            aboutTitle: 'Aksiyoona Daldala Oomisha Qonnaa Harargee',
+            aboutDesc: 'IFAA HAQAA aksiyoona daldala oomisha qonnaa Harargee keessatti beekamaa ta\'edha. Oomisha qonnaa qulqulluu fi filatamaa kan akka Khat (Jimaa), Buna Keelloo Harargee, fi Sangaa Foonii daldaluun maamiltoota keenyaaf ni dhiheessina.',
+            feats: ['Qulqullina Olaanaa', 'Geejjiba Ariifataa', 'Amanamummaa', 'Gatii Madaalawaa'],
+            prodTag: 'Oomisha Keenya', prodTitle: 'Oomisha Qonnaa Filatamaa',
+            prodDesc: 'Oomisha qonnaa Harargee irraa filatamanii fi qulqulluun isiniif dhihaatu',
+            prods: ['Jimaa Harargee qulqulluu fi qabbanaawaa filatamaa', 'Jimaa addaa Harargee kan muuxannoo addaa qabu', 'Buna keelloo Harargee urgaa\'aa fi mi\'aawaa', 'Foon qulqulluu fi qabbanaawaa Harargee'],
+            whyTag: 'Maaliif Nu Filattan?', whyTitle: 'Cimina Keenya',
+            whys: [['Oomisha Uumamaa', 'Oomisha keenya hundi uumamaa fi kemikaalii malee kan oomishame dha'], ['Yeroo Irratti', 'Oomisha keessan yeroo irratti qabbanaawaadhaan isiniif geessina'], ['Tajaajila Gaarii', 'Maamiltoota keenyaaf tajaajila olaanaa fi kabajaan kennina']],
+            testTag: 'Ejjennoo Maamiltoota', testTitle: 'Maal Jedhan Maamiltuun Keenya',
+            wholesaleTag: 'Daldala Guddaa', wholesaleTitle: 'Ajaja Daldala Guddaa', wholesaleBtn: 'Ajaja Galmachiisi',
+            contactTag: 'Quunnamtii', contactTitle: 'Nu Quunnamaa',
+            contactDesc: 'Gaaffii yookiin ajaja yoo qabaattan, karaa armaan gadiitiin nu quunnamaa',
+            contactLabels: ['Bakka', 'Bilbila', 'Imeelii', 'Sa\'aatii Hojii'],
+            hoursText: 'Wiixata - Sambata: 8:00 AM - 6:00 PM',
+            formTitle: 'Ergaa Nu Ergaa', nameLabel: 'Maqaa', phoneFormLabel: 'Bilbila', msgLabel: 'Ergaa', sendBtn: 'Ergaa Ergi',
+            successMsg: 'Ergaan keessan milkaa\'inaan ergameera!',
+            footerAbout: 'Aksiyoona daldala oomisha qonnaa Harargee. Qulqullina fi tajaajila gaarii.',
+            footerProducts: 'Oomisha', footerLinks: 'Geessituu', footerContact: 'Quunnamtii'
+        },
+        am: {
+            nav: ['ዋና', 'ስለ እኛ', 'ምርቶች', 'ምስክር', 'አድራሻ'],
+            heroSubtitle: 'የግብርና ምርቶች ንግድ ድርጅት',
+            heroDesc: 'የሐረርጌ ምርጥ የግብርና ምርቶች — ጫት፣ ጅማ፣ ቡና፣ እና ስጋ',
+            heroBtn1: 'ምርቶቻችን', heroBtn2: 'ያግኙን',
+            stats: ['ዓመት ልምድ', 'ምርጥ ምርቶች', 'ደንበኞች', 'ጥራት'],
+            aboutTag: 'ስለ እኛ',
+            aboutTitle: 'የሐረርጌ የግብርና ምርቶች ንግድ',
+            aboutDesc: 'ኢፋ ሃቃ በሐረርጌ ውስጥ የታወቀ የግብርና ምርቶች ንግድ ድርጅት ነው። እንደ ጫት (ጅማ)፣ ቢጫ ቡና እና ስጋ ያሉ ጥራት ያላቸው የግብርና ምርቶችን ለደንበኞቻችን እናቀርባለን።',
+            feats: ['ከፍተኛ ጥራት', 'ፈጣን ማድረስ', 'ታማኝነት', 'ተመጣጣኝ ዋጋ'],
+            prodTag: 'ምርቶቻችን', prodTitle: 'ምርጥ የግብርና ምርቶች',
+            prodDesc: 'ከሐረርጌ የተመረጡ ጥራት ያላቸው የግብርና ምርቶች',
+            prods: ['ጥራት ያለው ትኩስ ጅማ ከሐረርጌ', 'ልዩ የሐረርጌ ጅማ ልዩ ጣዕም ያለው', 'ከሐረርጌ ቢጫ ቡና ጥሩ መዓዛ ያለው', 'ትኩስ ጥራት ያለው ስጋ ከሐረርጌ'],
+            whyTag: 'ለምን እኛን ይምረጡ?', whyTitle: 'ጥንካሬያችን',
+            whys: [['ተፈጥሯዊ ምርት', 'ሁሉም ምርቶቻችን ተፈጥሯዊ እና ኬሚካል ነጻ ናቸው'], ['በሰዓቱ', 'ምርቶችዎን በሰዓቱ ትኩስ እናደርሳለን'], ['ጥሩ አገልግሎት', 'ለደንበኞቻችን ከፍተኛ አገልግሎት እንሰጣለን']],
+            testTag: 'ደንበኞች ምስክር', testTitle: 'ደንበኞች ምን ይላሉ',
+            wholesaleTag: 'ጅምላ ትእዛዝ', wholesaleTitle: 'ጅምላ ትዕዛዞች', wholesaleBtn: 'ትዕዛዝ ላክ',
+            contactTag: 'አድራሻ', contactTitle: 'ያግኙን',
+            contactDesc: 'ጥያቄ ወይም ትዕዛዝ ካለዎት በሚከተሉት መንገዶች ያግኙን',
+            contactLabels: ['ቦታ', 'ስልክ', 'ኢሜል', 'የስራ ሰዓት'],
+            hoursText: 'ሰኞ - ቅዳሜ: 8:00 AM - 6:00 PM',
+            formTitle: 'መልዕክት ይላኩልን', nameLabel: 'ስም', phoneFormLabel: 'ስልክ', msgLabel: 'መልዕክት', sendBtn: 'መልዕክት ላክ',
+            successMsg: 'መልዕክትዎ በተሳካ ሁኔታ ተልኳል!',
+            footerAbout: 'የሐረርጌ የግብርና ምርቶች ንግድ ድርጅት። ጥራት እና ጥሩ አገልግሎት።',
+            footerProducts: 'ምርቶች', footerLinks: 'አገናኞች', footerContact: 'አድራሻ'
+        },
+        en: {
+            nav: ['Home', 'About', 'Products', 'Reviews', 'Contact'],
+            heroSubtitle: 'Agricultural Products Trading Company',
+            heroDesc: 'Premium Harargee Agricultural Products — Khat, Jimaa, Yellow Coffee & Fresh Meat',
+            heroBtn1: 'Our Products', heroBtn2: 'Contact Us',
+            stats: ['Years Experience', 'Premium Products', 'Customers', 'Quality'],
+            aboutTag: 'About Us',
+            aboutTitle: 'Harargee Agricultural Products Trading',
+            aboutDesc: 'IFAA HAQAA is a renowned agricultural products trading company in Harargee. We provide premium quality products including Khat (Jimaa), Harargee Yellow Coffee, and Fresh Meat to our valued customers with years of trusted experience.',
+            feats: ['Premium Quality', 'Fast Delivery', 'Trustworthy', 'Fair Pricing'],
+            prodTag: 'Our Products', prodTitle: 'Premium Agricultural Products',
+            prodDesc: 'Selected premium quality agricultural products from Harargee',
+            prods: ['Premium fresh Harargee Jimaa, carefully selected', 'Special Harargee Jimaa with unique experience', 'Aromatic Harargee Yellow Coffee with rich flavor', 'Fresh premium quality meat from Harargee'],
+            whyTag: 'Why Choose Us?', whyTitle: 'Our Strengths',
+            whys: [['Natural Products', 'All our products are natural and chemical-free'], ['On Time', 'We deliver your products fresh and on time'], ['Great Service', 'We provide premium service to all our customers']],
+            testTag: 'Customer Reviews', testTitle: 'What Our Customers Say',
+            wholesaleTag: 'Bulk Orders', wholesaleTitle: 'Bulk & Wholesale', wholesaleBtn: 'Place Bulk Order',
+            contactTag: 'Contact', contactTitle: 'Contact Us',
+            contactDesc: 'If you have questions or orders, reach us through the following channels',
+            contactLabels: ['Location', 'Phone', 'Email', 'Working Hours'],
+            hoursText: 'Monday - Saturday: 8:00 AM - 6:00 PM',
+            formTitle: 'Send Us a Message', nameLabel: 'Name', phoneFormLabel: 'Phone', msgLabel: 'Message', sendBtn: 'Send Message',
+            successMsg: 'Your message has been sent successfully!',
+            footerAbout: 'Harargee agricultural products trading company. Quality and great service.',
+            footerProducts: 'Products', footerLinks: 'Links', footerContact: 'Contact'
+        }
+    };
+
+    function switchLanguage(lang) {
+        const t = translations[lang];
+        if (!t) return;
+        document.querySelectorAll('.nav-link').forEach((el, i) => el.textContent = t.nav[i]);
+        document.querySelectorAll('.mobile-nav').forEach((el, i) => el.textContent = t.nav[i]);
+        document.getElementById('heroSubtitle').textContent = t.heroSubtitle;
+        document.getElementById('heroDesc').textContent = t.heroDesc;
+        document.getElementById('heroBtn1').textContent = t.heroBtn1;
+        document.getElementById('heroBtn2').textContent = t.heroBtn2;
+        document.getElementById('stat1').textContent = t.stats[0];
+        document.getElementById('stat2').textContent = t.stats[1];
+        document.getElementById('stat3').textContent = t.stats[2];
+        document.getElementById('stat4').textContent = t.stats[3];
+        document.getElementById('aboutTag').textContent = t.aboutTag;
+        document.getElementById('aboutDesc').textContent = t.aboutDesc;
+        document.getElementById('feat1').textContent = t.feats[0];
+        document.getElementById('feat2').textContent = t.feats[1];
+        document.getElementById('feat3').textContent = t.feats[2];
+        document.getElementById('feat4').textContent = t.feats[3];
+        document.getElementById('prodTag').textContent = t.prodTag;
+        document.getElementById('prodDesc').textContent = t.prodDesc;
+        document.getElementById('prod1Desc').textContent = t.prods[0];
+        document.getElementById('prod2Desc').textContent = t.prods[1];
+        document.getElementById('prod3Desc').textContent = t.prods[2];
+        document.getElementById('prod4Desc').textContent = t.prods[3];
+        document.getElementById('whyTag').textContent = t.whyTag;
+        document.getElementById('why1Title').textContent = t.whys[0][0];
+        document.getElementById('why1Desc').textContent = t.whys[0][1];
+        document.getElementById('why2Title').textContent = t.whys[1][0];
+        document.getElementById('why2Desc').textContent = t.whys[1][1];
+        document.getElementById('why3Title').textContent = t.whys[2][0];
+        document.getElementById('why3Desc').textContent = t.whys[2][1];
+        document.getElementById('testTag').textContent = t.testTag;
+        document.getElementById('testTitle').textContent = t.testTitle;
+        document.getElementById('wholesaleTag').textContent = t.wholesaleTag;
+        document.getElementById('wholesaleTitle').textContent = t.wholesaleTitle;
+        document.getElementById('wholesaleBtn').textContent = t.wholesaleBtn;
+        document.getElementById('contactTag').textContent = t.contactTag;
+        document.getElementById('contactDesc').textContent = t.contactDesc;
+        document.getElementById('locLabel').textContent = t.contactLabels[0];
+        document.getElementById('phoneLabel').textContent = t.contactLabels[1];
+        document.getElementById('emailLabel').textContent = t.contactLabels[2];
+        document.getElementById('hoursLabel').textContent = t.contactLabels[3];
+        document.getElementById('hoursText').textContent = t.hoursText;
+        document.getElementById('formTitle').textContent = t.formTitle;
+        document.getElementById('nameLabel').textContent = t.nameLabel;
+        document.getElementById('phoneFormLabel').textContent = t.phoneFormLabel;
+        document.getElementById('msgLabel').textContent = t.msgLabel;
+        document.getElementById('sendBtn').textContent = t.sendBtn;
+        document.getElementById('successMsg').textContent = t.successMsg;
+        document.getElementById('footerAbout').textContent = t.footerAbout;
+        document.getElementById('footerProducts').textContent = t.footerProducts;
+        document.getElementById('footerLinks').textContent = t.footerLinks;
+        document.getElementById('footerContact').textContent = t.footerContact;
+    }
+
+    // Language selector
+    document.getElementById('langSelect').addEventListener('change', (e) => switchLanguage(e.target.value));
+
+    // Mobile menu
+    document.getElementById('mobileMenuBtn').addEventListener('click', () => {
+        document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+    document.querySelectorAll('.mobile-nav').forEach(link => {
+        link.addEventListener('click', () => document.getElementById('mobileMenu').classList.add('hidden'));
+    });
+
+    // Contact form
+    document.getElementById('contactForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        document.getElementById('formSuccess').classList.remove('hidden');
+        e.target.reset();
+        setTimeout(() => document.getElementById('formSuccess').classList.add('hidden'), 4000);
+    });
+
+    // Animate counters on scroll into view
+    const statsSection = document.querySelector('.bg-forest-800');
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                animateCounters();
+                observer.unobserve(entry.target);
+            }
+        });
+    });
+    if (statsSection) observer.observe(statsSection);
+
+    // Element SDK
+    const defaultConfig = {
+        company_name: 'IFAA HAQAA',
+        company_tagline: 'AKSIYOONA DALDALA',
+        hero_subtitle: 'Aksiyoona Daldala Oomisha Qonnaa',
+        hero_description: 'Oomisha Qonnaa Harargee Filatamaa — Khat, Jimaa, Buna Harargee, fi Sangaa Foonii',
+        about_text: 'IFAA HAQAA aksiyoona daldala oomisha qonnaa Harargee keessatti beekamaa ta\'edha.',
+        contact_address: 'Markato Abdo Barenda, Harar, Ethiopia',
+        contact_phone: '+251 915 514 429',
+        contact_email: 'aksiyoonaifaahaqaa@gmail.com',
+        whatsapp_number: '+251915514429',
+        testimonials_label: 'What Our Customers Say',
+        wholesale_label: 'Bulk Orders & Wholesale',
+        background_color: '#1a3a1a',
+        surface_color: '#ffffff',
+        text_color: '#1a3a1a',
+        accent_color: '#c29134',
+        secondary_action_color: '#2d6b1f',
+        font_family: 'Playfair Display',
+        font_size: 16
+    };
+
+    window.elementSdk.init({
+        defaultConfig,
+        onConfigChange: async (config) => {
+            const bg = config.background_color || defaultConfig.background_color;
+            const surface = config.surface_color || defaultConfig.surface_color;
+            const text = config.text_color || defaultConfig.text_color;
+            const accent = config.accent_color || defaultConfig.accent_color;
+            const secondary = config.secondary_action_color || defaultConfig.secondary_action_color;
+            const font = config.font_family || defaultConfig.font_family;
+            const size = config.font_size || defaultConfig.font_size;
+
+            document.documentElement.style.setProperty('--bg', bg);
+            document.querySelector('.nav-glass').style.background = `${bg}dd`;
+            document.querySelectorAll('.btn-primary').forEach(el => el.style.background = `linear-gradient(135deg, ${accent}, ${accent}cc)`);
+
+            const titles = document.querySelectorAll('h1, h2, h3, h4');
+            titles.forEach(el => { el.style.fontFamily = `${font}, Playfair Display, serif`; });
+
+            document.body.style.fontSize = `${size}px`;
+
+            if (config.company_name) document.getElementById('nav-title').textContent = config.company_name;
+            if (config.company_tagline) document.getElementById('nav-tagline').textContent = config.company_tagline;
+            if (config.hero_subtitle) document.getElementById('heroSubtitle').textContent = config.hero_subtitle;
+            if (config.hero_description) document.getElementById('heroDesc').textContent = config.hero_description;
+            if (config.about_text) document.getElementById('aboutDesc').textContent = config.about_text;
+            if (config.contact_address) document.getElementById('contact-address-display').textContent = config.contact_address;
+            if (config.contact_phone) document.getElementById('contact-phone-display').textContent = config.contact_phone;
+            if (config.contact_email) document.getElementById('contact-email-display').textContent = config.contact_email;
+        },
+        mapToCapabilities: (config) => ({
+            recolorables: [
+                { get: () => config.background_color || defaultConfig.background_color, set: (v) => { config.background_color = v; window.elementSdk.setConfig({ background_color: v }); } },
+                { get: () => config.surface_color || defaultConfig.surface_color, set: (v) => { config.surface_color = v; window.elementSdk.setConfig({ surface_color: v }); } },
+                { get: () => config.text_color || defaultConfig.text_color, set: (v) => { config.text_color = v; window.elementSdk.setConfig({ text_color: v }); } },
+                { get: () => config.accent_color || defaultConfig.accent_color, set: (v) => { config.accent_color = v; window.elementSdk.setConfig({ accent_color: v }); } },
+                { get: () => config.secondary_action_color || defaultConfig.secondary_action_color, set: (v) => { config.secondary_action_color = v; window.elementSdk.setConfig({ secondary_action_color: v }); } }
+            ],
+            borderables: [],
+            fontEditable: { get: () => config.font_family || defaultConfig.font_family, set: (v) => { config.font_family = v; window.elementSdk.setConfig({ font_family: v }); } },
+            fontSizeable: { get: () => config.font_size || defaultConfig.font_size, set: (v) => { config.font_size = v; window.elementSdk.setConfig({ font_size: v }); } }
+        }),
+        mapToEditPanelValues: (config) => new Map([
+            ['company_name', config.company_name || defaultConfig.company_name],
+            ['company_tagline', config.company_tagline || defaultConfig.company_tagline],
+            ['hero_subtitle', config.hero_subtitle || defaultConfig.hero_subtitle],
+            ['hero_description', config.hero_description || defaultConfig.hero_description],
+            ['about_text', config.about_text || defaultConfig.about_text],
+            ['contact_address', config.contact_address || defaultConfig.contact_address],
+            ['contact_phone', config.contact_phone || defaultConfig.contact_phone],
+            ['contact_email', config.contact_email || defaultConfig.contact_email],
+            ['whatsapp_number', config.whatsapp_number || defaultConfig.whatsapp_number],
+            ['testimonials_label', config.testimonials_label || defaultConfig.testimonials_label],
+            ['wholesale_label', config.wholesale_label || defaultConfig.wholesale_label]
+        ])
+    });
+
+    // Update WhatsApp button link dynamically
+    const updateWhatsAppButton = () => {
+        const whatsappBtn = document.getElementById('whatsappBtn');
+        const number = window.elementSdk?.config?.whatsapp_number || defaultConfig.whatsapp_number;
+        whatsappBtn.href = `https://wa.me/${number.replace(/\D/g, '')}`;
+    };
+    updateWhatsAppButton();
+
+    lucide.createIcons();
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a017669a1fd79eea',t:'MTc3OTc0MjEwNA=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
